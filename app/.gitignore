@@ -1,0 +1,8 @@
+/build
+# Google Services
+google-services.json
+
+# Keystore / Credential
+*.jks
+*.keystore
+*.key
